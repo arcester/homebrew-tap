@@ -1,6 +1,6 @@
 cask "paella" do
-  version "1.0.0"
-  sha256 "2eec98875dcddc39ac1e675833a983c1de4e9650fd5b99fc87805732b5fe54e7"
+  version "1.0.1"
+  sha256 "19da614da32d878794172fe4824bbf3a19f1018f1b38aba629ec88a3247cb589"
 
   url "https://github.com/arcester/paella/releases/download/v#{version}/Paella-#{version}.zip"
   name "Paella"
