@@ -17,11 +17,12 @@ cask "paella" do
 
   app "Paella.app"
 
-  uninstall launchctl: "com.guzman.Paella.watchdog",
-            quit:      "com.guzman.Paella"
+  # Not `launchctl:` here: brew upgrade runs uninstall and would delete the watchdog agent.
+  uninstall quit: "com.guzman.Paella"
 
-  zap delete: "/etc/sudoers.d/paella",
-      trash:  [
+  zap launchctl: "com.guzman.Paella.watchdog",
+      delete:    "/etc/sudoers.d/paella",
+      trash:     [
         "~/Library/Application Support/Paella",
         "~/Library/LaunchAgents/com.guzman.Paella.watchdog.plist",
         "~/Library/Preferences/com.guzman.Paella.plist",
