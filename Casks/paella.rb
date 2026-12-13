@@ -5,7 +5,7 @@ cask "paella" do
   url "https://github.com/arcester/paella/releases/download/v#{version}/Paella-#{version}.zip"
   name "Paella"
   desc "Menu bar thermostat for fanless MacBook Air"
-  homepage "https://github.com/arcester/paella"
+  homepage "https://arcester.github.io/paella/"
 
   livecheck do
     url :url
